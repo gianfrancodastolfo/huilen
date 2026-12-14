@@ -1,0 +1,12 @@
+{
+  "name": "Huilen Pastelería",
+  "short_name": "Huilen",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf8f0",
+  "theme_color": "#5c6e43",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
